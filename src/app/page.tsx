@@ -36,7 +36,7 @@ const TIMELINE: TimelineItem[] = [
     title: "",
     description:
       "",
-    image: "/photos/Foto3.jpeg",
+    image: "/photos/Foto1.jpeg",
   },
   {
     emoji: "💘",
@@ -45,7 +45,7 @@ const TIMELINE: TimelineItem[] = [
     title: "",
     description:
       "",
-    image: "/photos/Foto1.jpeg",
+    image: "/photos/foto2.jpeg",
   },
   {
     emoji: "🥰",
@@ -54,7 +54,7 @@ const TIMELINE: TimelineItem[] = [
     title: "",
     description:
       "",
-    image: "/photos/Foto2.jpeg",
+    image: "/photos/foto3.jpeg",
   },
   {
     emoji: "💕",
@@ -63,7 +63,7 @@ const TIMELINE: TimelineItem[] = [
     title: "",
     description:
       "",
-    image: "/photos/Foto5.jpeg",
+    image: "/photos/foto4.jpeg",
   },
   {
     emoji: "🤩",
@@ -72,7 +72,7 @@ const TIMELINE: TimelineItem[] = [
     title: "",
     description:
       "",
-    image: "/photos/Foto4.jpeg",
+    image: "/photos/foto5.jpeg",
   },
   {
     emoji: "🤗",
@@ -81,7 +81,7 @@ const TIMELINE: TimelineItem[] = [
     title: "",
     description:
       "",
-    image: "/photos/Foto7.jpeg",
+    image: "/photos/foto6.jpeg",
   },
   {
     emoji: "🧸",
@@ -90,7 +90,7 @@ const TIMELINE: TimelineItem[] = [
     title: "",
     description:
       "",
-    image: "/photos/Foto6.jpeg",
+    image: "/photos/foto7.jpeg",
   },
 ];
 
