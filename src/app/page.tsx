@@ -36,7 +36,7 @@ const TIMELINE: TimelineItem[] = [
     title: "",
     description:
       "",
-    image: "/photos/Foto1.jpeg",
+    image: "/photos/Foto3.jpeg",
   },
   {
     emoji: "💘",
@@ -45,7 +45,7 @@ const TIMELINE: TimelineItem[] = [
     title: "",
     description:
       "",
-    image: "/photos/Foto3.jpeg",
+    image: "/photos/Foto1.jpeg",
   },
   {
     emoji: "🥰",
